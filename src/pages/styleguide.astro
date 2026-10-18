@@ -1,0 +1,58 @@
+---
+// Every design-system component on one page. Not linked from the site or the sitemap.
+import Base from '../layouts/Base.astro';
+import Panel from '../components/Panel.astro';
+import BevelButton from '../components/BevelButton.astro';
+import Badge88 from '../components/Badge88.astro';
+import Ticker from '../components/Ticker.astro';
+import HitCounter from '../components/HitCounter.astro';
+import Status from '../components/Status.astro';
+import ListenButtons from '../components/ListenButtons.astro';
+---
+
+<Base title="Styleguide">
+  <header class="banner" slot="header">
+    <h1>Styleguide</h1>
+    <p>all the parts</p>
+  </header>
+
+  <Ticker items={['This is the ticker', 'It scrolls forever', 'Unless you prefer reduced motion']} />
+
+  <Panel title="Panel with prose">
+    <div class="prose">
+      <p>Long writing is set in Times. <a href="#">A link</a> and <a href="/">a visited link</a>.</p>
+      <blockquote>A pull quote looks like this.</blockquote>
+    </div>
+  </Panel>
+
+  <Panel title="Buttons & statuses">
+    <p>
+      <BevelButton href="#">Bevel button</BevelButton>
+      <BevelButton href="#">Another one</BevelButton>
+    </p>
+    <p><Status status="new" /> <Status status="construction" /> <Status status="updated" updated="12/2026" /></p>
+    <p class="meta">Meta text, for dates and small print.</p>
+  </Panel>
+
+  <Panel title="Listening buttons">
+    <ListenButtons
+      links={{
+        bandcamp: 'https://bandcamp.com/',
+        spotify: 'https://open.spotify.com/',
+        appleMusic: 'https://music.apple.com/',
+        youtube: 'https://www.youtube.com/',
+      }}
+      title="Example"
+    />
+  </Panel>
+
+  <Panel title="88×31 badges">
+    <ul class="badges">
+      <li><Badge88 icon="♫" lines={['music', 'retro']} iconBg="#6633cc" bg="#000033" fg="#ff99ff" /></li>
+      <li><Badge88 icon="✎" lines={['writing']} iconBg="#800000" bg="#ffffff" /></li>
+      <li><Badge88 lines={['under', 'construction']} bg="#ffcc00" /></li>
+    </ul>
+  </Panel>
+
+  <HitCounter label="Counter" value="0001999" />
+</Base>

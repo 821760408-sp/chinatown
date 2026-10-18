@@ -1,0 +1,14 @@
+---
+import type { RegionStatus } from '../data/regions';
+
+interface Props {
+  status: RegionStatus;
+  updated?: string;
+}
+
+const { status, updated } = Astro.props;
+---
+
+{status === 'new' && <span class="new">NEW!</span>}
+{status === 'construction' && <span class="status construction">🚧 under construction</span>}
+{status === 'updated' && <span class="status updated">updated {updated}</span>}

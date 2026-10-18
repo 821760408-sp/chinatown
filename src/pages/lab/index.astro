@@ -1,0 +1,23 @@
+---
+import RegionLayout from '../../layouts/RegionLayout.astro';
+import Panel from '../../components/Panel.astro';
+import { url } from '../../lib/site';
+
+// Add an entry here for each app in src/pages/lab/.
+const apps = [
+  { slug: 'word-counter', title: 'Word counter', summary: 'Count words, characters and reading time.' },
+];
+---
+
+<RegionLayout region="lab">
+  <Panel title="C:\LAB\*.EXE">
+    <ul class="listing">
+      {apps.map((a) => (
+        <li>
+          <a href={url(`/lab/${a.slug}/`)}><b>{a.title}</b></a><br />
+          {a.summary}
+        </li>
+      ))}
+    </ul>
+  </Panel>
+</RegionLayout>

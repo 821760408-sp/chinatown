@@ -1,0 +1,27 @@
+---
+import Badge88 from './Badge88.astro';
+import { SITE, url } from '../lib/site';
+
+const updated = new Date().toLocaleDateString('en-US', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+  timeZone: 'UTC',
+});
+---
+
+<footer class="site-footer">
+  <hr class="rainbow" />
+  <p>
+    <a href={url('/')}>Front door</a>{' | '}
+    <a href={url('/sitemap/')}>Sitemap</a>{' | '}
+    <a href={url('/rss.xml')}>RSS</a>
+  </p>
+  <ul class="badges">
+    <li><Badge88 icon="A" lines={['built with', 'Astro']} href="https://astro.build" iconBg="#ff5d01" bg="#17191e" fg="#ffffff" /></li>
+    <li><Badge88 icon="⌂" lines={['hand made', 'no CMS']} iconBg="#008080" /></li>
+    <li><Badge88 icon="✓" lines={['no', 'cookies']} iconBg="#008000" bg="#ffffcc" /></li>
+    <li><Badge88 lines={['best viewed', 'at 800×600']} bg="#000080" fg="#ffff00" /></li>
+  </ul>
+  <p>© {new Date().getFullYear()} {SITE.author} · Last updated {updated}</p>
+</footer>

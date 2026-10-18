@@ -26,4 +26,28 @@ const projects = defineCollection({
   }),
 });
 
-export const collections = { writing, projects };
+const music2026 = defineCollection({
+  // Files starting with "_" (the intro and outro essays) are not entries.
+  loader: glob({ pattern: '[^_]*.{md,mdx}', base: './src/content/music-2026' }),
+  schema: ({ image }) =>
+    z.object({
+      title: z.string(),
+      artist: z.string(),
+      kind: z.enum(['album', 'ep', 'single', 'track']),
+      released: z.coerce.date().optional(),
+      order: z.number(),
+      cover: image().optional(),
+      startWith: z.string().optional(),
+      pullQuote: z.string().optional(),
+      links: z
+        .object({
+          bandcamp: z.url().optional(),
+          spotify: z.url().optional(),
+          appleMusic: z.url().optional(),
+          youtube: z.url().optional(),
+        })
+        .default({}),
+    }),
+});
+
+export const collections = { writing, projects, music2026 };

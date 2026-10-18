@@ -1,0 +1,29 @@
+---
+import { getCollection, render } from 'astro:content';
+import RegionLayout from '../../layouts/RegionLayout.astro';
+import Panel from '../../components/Panel.astro';
+import BevelButton from '../../components/BevelButton.astro';
+
+export async function getStaticPaths() {
+  const projects = await getCollection('projects');
+  return projects.map((project) => ({ params: { id: project.id }, props: { project } }));
+}
+
+const { project } = Astro.props;
+const { Content } = await render(project);
+const { title, summary, year, role, tools, link } = project.data;
+---
+
+<RegionLayout region="work" title={title} description={summary}>
+  <Panel title={title} level={2}>
+    <p><i>{summary}</i></p>
+    <p class="meta">
+      {year}{role && ` · ${role}`}{tools.length > 0 && ` · ${tools.join(', ')}`}
+    </p>
+    {link && <p><BevelButton href={link} external>Visit project »</BevelButton></p>}
+    <hr />
+    <article class="prose">
+      <Content />
+    </article>
+  </Panel>
+</RegionLayout>

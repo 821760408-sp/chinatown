@@ -4,9 +4,7 @@ Part of [PLAN.md](PLAN.md). This phase restyles the site as a personal homepage 
 around 1999–2002. It turns the home page into a front door that links to separate
 **regions** (sub-projects). The first region is a **2026 music retrospective**.
 
-> **To confirm:** the brief said "1999–2022". This plan assumes **1999–2002**, the
-> GeoCities / Angelfire / early-blog years. If you really meant up to 2022, the
-> look would be different, so tell me before Step 1.
+> **Era confirmed:** 1999–2002, the GeoCities / Angelfire / early-blog years.
 
 ---
 
@@ -139,14 +137,14 @@ practice; (b) no covers, with a typographic panel per entry, which is very 2000;
 
 ## 4. Build steps
 
-| Step | What | Done when |
-|---|---|---|
-| 1 | **Design system**: new global CSS + tokens, base layout, panel / titlebar / bevel button / badge / ticker / counter / "NEW!" components | A test page shows every component; works at 375px wide and with reduced motion |
-| 2 | **Regions + front door**: `regions.ts`, `RegionLayout`, new `/`, `/sitemap/`; move Work/Writing/Apps to `/work/`, `/writing/`, `/lab/` in the new style | Front door lists every region; all old content reachable |
-| 3 | **Music Retro skeleton**: `music-2026` collection + schema, page with header / contents / entries / outro, listening buttons, 2–3 placeholder entries | Page builds from Markdown; buttons only show for filled-in links |
-| 4 | **Your content**: you write the intro, entries and outro; I wire in links and covers | Real entries replace placeholders |
-| 5 | **Decorations & polish**: 88×31 badges, background tiles, favicon, 404 in the same style, "What's new" log | Front door feels finished |
-| 6 | **QA**: phone layout, keyboard navigation, contrast, reduced motion, Lighthouse, link check | No accessibility errors; all listening links resolve |
+| Step | What | Done when | Status |
+|---|---|---|---|
+| 1 | **Design system**: new global CSS + tokens, base layout, panel / titlebar / bevel button / badge / ticker / counter / "NEW!" components | A test page shows every component; works at 375px wide and with reduced motion | ✅ done |
+| 2 | **Regions + front door**: `regions.ts`, `RegionLayout`, new `/`, `/sitemap/`; move Work/Writing/Apps to `/work/`, `/writing/`, `/lab/` in the new style | Front door lists every region; all old content reachable | ✅ done |
+| 3 | **Music Retro skeleton**: `music-2026` collection + schema, page with header / contents / entries / outro, listening buttons, 2–3 placeholder entries | Page builds from Markdown; buttons only show for filled-in links | ✅ done |
+| 4 | **Your content**: you write the intro, entries and outro; I wire in links and covers | Real entries replace placeholders | ⏳ yours |
+| 5 | **Decorations & polish**: 88×31 badges, background tiles, favicon, 404 in the same style, "What's new" log | Front door feels finished | todo |
+| 6 | **QA**: phone layout, keyboard navigation, contrast, reduced motion, Lighthouse, link check | No accessibility errors; all listening links resolve | todo |
 
 Steps 1–3 are mine and can go in one pass. Step 4 is yours, and can start in parallel
 as plain Markdown, even before the page exists.
@@ -155,8 +153,8 @@ as plain Markdown, even before the page exists.
 
 ## 5. What I need from you
 
-- [ ] Confirm the era: **1999–2002** (assumed) or something else?
-- [ ] URL slug for the retro: `/music-2026/` (assumed), `/2026/`, `/retro-2026/`, …
+- [x] Confirm the era: **1999–2002**
+- [x] URL slug for the retro: `/music-2026/` (default; easy to change)
 - [ ] Ranked list, or just an order?
 - [ ] Your list of releases: title + artist is enough to start. I can find the links.
 - [ ] Cover art choice: (a), (b) or (c) above.

@@ -1,0 +1,17 @@
+---
+// A <marquee>, rebuilt in CSS. It stops scrolling under prefers-reduced-motion.
+interface Props {
+  items: string[];
+  label?: string;
+}
+
+const { items, label = 'News ticker' } = Astro.props;
+const text = items.join('  ★  ');
+---
+
+<div class="ticker" role="marquee" aria-label={label}>
+  <div class="ticker-track">
+    <span>{text}</span>
+    <span aria-hidden="true">{text}</span>
+  </div>
+</div>

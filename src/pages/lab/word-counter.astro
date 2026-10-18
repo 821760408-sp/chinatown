@@ -1,29 +1,26 @@
 ---
 // Example app: a plain <script> island. Astro bundles it and only loads it on this page.
-import Base from '../../layouts/Base.astro';
-import { url } from '../../lib/site';
+import RegionLayout from '../../layouts/RegionLayout.astro';
+import Panel from '../../components/Panel.astro';
 ---
 
-<Base title="Word counter" description="Count words, characters and reading time.">
-  <p class="meta"><a href={url('/apps/')}>← Apps</a></p>
-  <h1>Word counter</h1>
-  <div class="card">
-    <label for="wc-input" class="meta">Paste or type some text</label>
+<RegionLayout region="lab" title="Word counter" description="Count words, characters and reading time.">
+  <Panel title="WORDCNT.EXE">
+    <label for="wc-input">Paste or type some text:</label>
     <textarea id="wc-input" rows="8"></textarea>
     <p class="meta" id="wc-output" aria-live="polite">0 words · 0 characters · 0 min read</p>
-  </div>
-</Base>
+  </Panel>
+</RegionLayout>
 
 <style>
   textarea {
     width: 100%;
     margin-top: 0.5rem;
     padding: 0.75rem;
-    font: inherit;
+    font: 14px/1.5 var(--font-mono);
     color: inherit;
-    background: var(--bg);
-    border: 1px solid var(--line);
-    border-radius: 6px;
+    background: #000000;
+    border: 2px inset #c0c0c0;
     resize: vertical;
   }
 </style>

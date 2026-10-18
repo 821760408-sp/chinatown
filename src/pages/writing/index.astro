@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
-import Base from '../../layouts/Base.astro';
+import RegionLayout from '../../layouts/RegionLayout.astro';
+import Panel from '../../components/Panel.astro';
 import { formatDate, url } from '../../lib/site';
 
 const posts = (await getCollection('writing', ({ data }) => !data.draft)).sort(
@@ -8,16 +9,17 @@ const posts = (await getCollection('writing', ({ data }) => !data.draft)).sort(
 );
 ---
 
-<Base title="Writing" description="Essays, notes, and write-ups.">
-  <h1>Writing</h1>
-  <p class="lede">Essays, notes, and write-ups. <a href={url('/rss.xml')}>Subscribe via RSS</a>.</p>
-  <ul class="list">
-    {posts.map((p) => (
-      <li>
-        <a href={url(`/writing/${p.id}/`)}>{p.data.title}</a>
-        <p class="meta">{formatDate(p.data.date)}</p>
-        <p>{p.data.description}</p>
-      </li>
-    ))}
-  </ul>
-</Base>
+<RegionLayout region="writing">
+  <Panel title="Archive">
+    <ul class="listing">
+      {posts.map((p) => (
+        <li>
+          <a href={url(`/writing/${p.id}/`)}><b>{p.data.title}</b></a>
+          <span class="meta"> ({formatDate(p.data.date)})</span><br />
+          {p.data.description}
+        </li>
+      ))}
+    </ul>
+    <p class="meta">Subscribe with your feed reader: <a href={url('/rss.xml')}>RSS</a></p>
+  </Panel>
+</RegionLayout>

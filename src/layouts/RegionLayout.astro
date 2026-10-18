@@ -1,0 +1,35 @@
+---
+import Base from './Base.astro';
+import { getRegion } from '../data/regions';
+import { url } from '../lib/site';
+
+interface Props {
+  region: string;
+  /** Page title; defaults to the region title. */
+  title?: string;
+  description?: string;
+  /** Extra breadcrumb after the region link, e.g. a post's parent list. */
+  crumbs?: { href: string; label: string }[];
+}
+
+const { region: slug, title, description, crumbs = [] } = Astro.props;
+const region = getRegion(slug);
+const isRegionHome = !title;
+---
+
+<Base title={title ?? region.title} description={description ?? region.blurb} theme={region.theme}>
+  <Fragment slot="header">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href={url('/')}>« Front door</a>
+      {!isRegionHome && <> » <a href={url(`/${region.slug}/`)}>{region.title}</a></>}
+      {crumbs.map((c) => <> » <a href={url(c.href)}>{c.label}</a></>)}
+    </nav>
+    {isRegionHome && (
+      <header class="banner">
+        <h1>{region.icon} {region.title} {region.icon}</h1>
+        <p>~ {region.tagline} ~</p>
+      </header>
+    )}
+  </Fragment>
+  <slot />
+</Base>

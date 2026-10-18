@@ -1,0 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+import RegionLayout from '../../layouts/RegionLayout.astro';
+import Panel from '../../components/Panel.astro';
+import { url } from '../../lib/site';
+
+const projects = (await getCollection('projects')).sort((a, b) => b.data.year - a.data.year);
+---
+
+<RegionLayout region="work">
+  <Panel title="Projects">
+    <ul class="listing">
+      {projects.map((p) => (
+        <li>
+          <a href={url(`/work/${p.id}/`)}><b>{p.data.title}</b></a>
+          <span class="meta"> ({p.data.year})</span><br />
+          {p.data.summary}
+        </li>
+      ))}
+    </ul>
+  </Panel>
+</RegionLayout>

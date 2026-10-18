@@ -1,0 +1,107 @@
+---
+import { getCollection, render } from 'astro:content';
+import { Image } from 'astro:assets';
+import RegionLayout from '../../layouts/RegionLayout.astro';
+import Panel from '../../components/Panel.astro';
+import ListenButtons, { type ListenLinks } from '../../components/ListenButtons.astro';
+import { Content as Intro } from '../../content/music-2026/_intro.md';
+import { Content as Outro } from '../../content/music-2026/_outro.md';
+
+// Full-year playlists, shown at the end. Fill in whichever services you use.
+const playlists: ListenLinks = {};
+
+const entries = await Promise.all(
+  (await getCollection('music2026'))
+    .sort((a, b) => a.data.order - b.data.order)
+    .map(async (entry) => ({ entry, Content: (await render(entry)).Content })),
+);
+
+const kindLabel = { album: 'Album', ep: 'EP', single: 'Single', track: 'Track' };
+const released = (date: Date) =>
+  date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+---
+
+<RegionLayout region="music-2026">
+  <Panel title="Intro.txt" id="top">
+    <div class="prose"><Intro /></div>
+  </Panel>
+
+  <Panel title="Contents">
+    <ol class="listing">
+      {entries.map(({ entry }) => (
+        <li><a href={`#${entry.id}`}>{entry.data.artist} — <i>{entry.data.title}</i></a></li>
+      ))}
+      <li class="no-number"><a href="#outro">Outro</a></li>
+    </ol>
+  </Panel>
+
+  {entries.map(({ entry, Content }, i) => {
+    const { title, artist, kind, cover, startWith, pullQuote, links } = entry.data;
+    return (
+      <Panel title={`#${i + 1} ${artist} — ${title}`} id={entry.id}>
+        <div class="entry-head">
+          {cover ? (
+            <Image src={cover} alt={`Cover of ${title} by ${artist}`} width={140} height={140} class="cover" />
+          ) : (
+            <div class="cover cover-fallback" aria-hidden="true">
+              <span class="cover-title">{title}</span>
+              <span class="cover-artist">{artist}</span>
+            </div>
+          )}
+          <div>
+            <p class="entry-title"><i>{title}</i></p>
+            <p class="entry-artist">{artist}</p>
+            <p class="meta">
+              {kindLabel[kind]}{entry.data.released && ` · released ${released(entry.data.released)}`}
+            </p>
+            {startWith && <p class="meta">▶ start with: <b>{startWith}</b></p>}
+          </div>
+        </div>
+        {pullQuote && <p class="pull-quote">“{pullQuote}”</p>}
+        <div class="prose"><Content /></div>
+        <ListenButtons links={links} title={`${title} by ${artist}`} />
+        <p class="back-top"><a href="#top">↑ back to top</a></p>
+      </Panel>
+    );
+  })}
+
+  <Panel title="Outro.txt" id="outro">
+    <div class="prose"><Outro /></div>
+    {Object.keys(playlists).length > 0 && (
+      <>
+        <p><b>The whole year, in one playlist:</b></p>
+        <ListenButtons links={playlists} title="the 2026 playlist" />
+      </>
+    )}
+  </Panel>
+</RegionLayout>
+
+<style>
+  .entry-head { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 12px; }
+  .entry-head p { margin: 0 0 4px; }
+  .entry-title { font: 22px/1.2 var(--font-text); }
+  .entry-artist { font: bold 14px/1.3 var(--font-ui); }
+  .cover {
+    width: 140px; height: 140px; flex-shrink: 0;
+    border: 2px solid; border-color: #808080 #ffffff #ffffff #808080;
+  }
+  .cover-fallback {
+    display: flex; flex-direction: column; justify-content: flex-end; gap: 4px;
+    padding: 10px;
+    background: linear-gradient(135deg, #330066, #000033 60%, #003366);
+    color: #ffffff; overflow: hidden;
+  }
+  .cover-title { font: italic 17px/1.1 var(--font-text); color: #ff99ff; }
+  .cover-artist { font: bold 10px/1.2 var(--font-ui); text-transform: uppercase; letter-spacing: 1px; color: #99ccff; }
+  .pull-quote {
+    margin: 0 0 12px; padding: 8px 12px;
+    border: 1px dashed var(--meta-fg);
+    font: italic 18px/1.4 var(--font-text); color: #ffff99;
+  }
+  .back-top { text-align: right; font-size: 11px; margin: 12px 0 0; }
+  .no-number { list-style: none; margin-left: -20px; }
+  @media (max-width: 600px) {
+    .entry-head { flex-direction: column; }
+    .cover { width: 120px; height: 120px; }
+  }
+</style>

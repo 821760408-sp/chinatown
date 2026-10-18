@@ -1,0 +1,28 @@
+---
+// An 88x31 web badge, drawn in CSS so there are no image assets to license.
+interface Props {
+  lines: string[];
+  icon?: string;
+  href?: string;
+  bg?: string;
+  fg?: string;
+  iconBg?: string;
+  iconFg?: string;
+  label?: string;
+}
+
+const { lines, icon, href, bg = '#c0c0c0', fg = '#000000', iconBg = '#000080', iconFg = '#ffffff', label } = Astro.props;
+const Tag = href ? 'a' : 'span';
+const external = href?.startsWith('http');
+---
+
+<Tag
+  class:list={['badge88', { solo: !icon }]}
+  href={href}
+  style={`background:${bg};color:${fg}`}
+  aria-label={label ?? lines.join(' ')}
+  {...external && { target: '_blank', rel: 'noopener' }}
+>
+  {icon && <span class="badge-left" style={`background:${iconBg};color:${iconFg}`} aria-hidden="true">{icon}</span>}
+  <span class="badge-right" aria-hidden="true">{lines.map((line) => <span>{line}</span>)}</span>
+</Tag>

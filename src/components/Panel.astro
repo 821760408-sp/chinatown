@@ -1,0 +1,25 @@
+---
+// A Win98-style window: titlebar + body. The title is a real heading for screen readers.
+interface Props {
+  title: string;
+  id?: string;
+  level?: 2 | 3;
+  class?: string;
+  controls?: boolean;
+}
+
+const { title, id, level = 2, class: className, controls = true } = Astro.props;
+const Heading = `h${level}` as 'h2' | 'h3';
+---
+
+<section class:list={['panel', className]} id={id}>
+  <Heading class="titlebar">
+    <span>{title}</span>
+    {controls && (
+      <span class="controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></span>
+    )}
+  </Heading>
+  <div class="panel-body">
+    <slot />
+  </div>
+</section>

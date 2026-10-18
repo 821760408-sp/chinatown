@@ -1,0 +1,16 @@
+---
+// Odometer-style counter. Decorative for now; a real count can come from GoatCounter (Phase 3).
+interface Props {
+  label: string;
+  value: string;
+}
+
+const { label, value } = Astro.props;
+---
+
+<p class="counter">
+  {label}
+  <span class="digits" aria-label={value}>
+    {[...value].map((digit) => <span aria-hidden="true">{digit}</span>)}
+  </span>
+</p>

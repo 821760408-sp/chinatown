@@ -1,0 +1,44 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Panel from '../components/Panel.astro';
+import { regions } from '../data/regions';
+import { url } from '../lib/site';
+
+// Pages inside each region, beyond its index page.
+const children: Record<string, { href: string; label: string }[]> = {
+  'music-2026': (await getCollection('music2026'))
+    .sort((a, b) => a.data.order - b.data.order)
+    .map((e) => ({ href: `/music-2026/#${e.id}`, label: `${e.data.artist} — ${e.data.title}` })),
+  work: (await getCollection('projects')).map((p) => ({ href: `/work/${p.id}/`, label: p.data.title })),
+  writing: (await getCollection('writing', ({ data }) => !data.draft)).map((p) => ({
+    href: `/writing/${p.id}/`,
+    label: p.data.title,
+  })),
+  lab: [{ href: '/lab/word-counter/', label: 'Word counter' }],
+};
+---
+
+<Base title="Sitemap" description="Every page on this site.">
+  <header class="banner" slot="header">
+    <h1>Sitemap</h1>
+    <p>every page on this site</p>
+  </header>
+
+  <Panel title="Sitemap">
+    <ul class="listing">
+      <li><a href={url('/')}>Front door</a></li>
+      {regions.map((region) => (
+        <li>
+          <a href={url(`/${region.slug}/`)}>{region.title}</a>
+          {children[region.slug]?.length > 0 && (
+            <ul class="listing">
+              {children[region.slug].map((c) => <li><a href={url(c.href)}>{c.label}</a></li>)}
+            </ul>
+          )}
+        </li>
+      ))}
+      <li><a href={url('/rss.xml')}>RSS feed</a></li>
+    </ul>
+  </Panel>
+</Base>

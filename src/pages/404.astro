@@ -1,9 +1,17 @@
 ---
 import Base from '../layouts/Base.astro';
+import Panel from '../components/Panel.astro';
 import { url } from '../lib/site';
 ---
 
-<Base title="Not found">
-  <h1>Page not found</h1>
-  <p class="lede">That page doesn't exist (or moved). <a href={url('/')}>Go home →</a></p>
+<Base title="404 Not Found">
+  <header class="banner" slot="header">
+    <h1>404</h1>
+    <p>this page has wandered off</p>
+  </header>
+  <Panel title="Error">
+    <p><b>The page cannot be found.</b></p>
+    <p>It may have moved, been renamed, or never existed at all.</p>
+    <p><a href={url('/')}>Return to the front door</a> or try the <a href={url('/sitemap/')}>sitemap</a>.</p>
+  </Panel>
 </Base>

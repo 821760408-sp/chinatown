@@ -1,0 +1,51 @@
+---
+// Beveled links to streaming services. Only services with a link are shown.
+export interface ListenLinks {
+  bandcamp?: string;
+  spotify?: string;
+  appleMusic?: string;
+  youtube?: string;
+}
+
+interface Props {
+  links: ListenLinks;
+  /** What is being listened to, for screen-reader labels. */
+  title: string;
+}
+
+const { links, title } = Astro.props;
+
+const services = [
+  { key: 'bandcamp', label: 'Bandcamp', color: '#1da0c3' },
+  { key: 'spotify', label: 'Spotify', color: '#1db954' },
+  { key: 'appleMusic', label: 'Apple Music', color: '#fa243c' },
+  { key: 'youtube', label: 'YouTube', color: '#ff0000' },
+] as const;
+
+const available = services.filter((s) => links[s.key]);
+---
+
+{available.length > 0 && (
+  <ul class="listen">
+    {available.map((s) => (
+      <li>
+        <a
+          class="bevel listen-btn"
+          href={links[s.key]}
+          target="_blank"
+          rel="noopener"
+          aria-label={`Listen to ${title} on ${s.label} (opens in a new tab)`}
+        >
+          <span class="listen-dot" style={`background:${s.color}`} aria-hidden="true"></span>
+          {s.label}
+        </a>
+      </li>
+    ))}
+  </ul>
+)}
+
+<style>
+  .listen { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 12px 0 0; list-style: none; }
+  .listen-btn { display: inline-flex; align-items: center; gap: 6px; font-weight: bold; }
+  .listen-dot { width: 9px; height: 9px; border: 1px solid #000; }
+</style>

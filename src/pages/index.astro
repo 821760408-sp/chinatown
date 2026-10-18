@@ -1,42 +1,55 @@
 ---
-import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { formatDate, url } from '../lib/site';
-
-const projects = (await getCollection('projects'))
-  .sort((a, b) => Number(b.data.featured) - Number(a.data.featured) || b.data.year - a.data.year)
-  .slice(0, 3);
-const posts = (await getCollection('writing', ({ data }) => !data.draft))
-  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
-  .slice(0, 3);
+import Panel from '../components/Panel.astro';
+import Ticker from '../components/Ticker.astro';
+import HitCounter from '../components/HitCounter.astro';
+import Status from '../components/Status.astro';
+import { regions, updates } from '../data/regions';
+import { url } from '../lib/site';
 ---
 
 <Base>
-  <h1>Hi, I'm Chinatown.</h1>
-  <p class="lede">
-    This is my corner of the web: things I've made, things I've written, and the odd small app.
-  </p>
+  <header class="banner" slot="header">
+    <h1>~*~ Chinatown's Homepage ~*~</h1>
+    <p>a small corner of the information superhighway</p>
+  </header>
 
-  <h2>Selected work</h2>
-  <ul class="list">
-    {projects.map((p) => (
-      <li>
-        <a href={url(`/projects/${p.id}/`)}>{p.data.title}</a>
-        <span class="meta"> · {p.data.year}</span>
-        <p>{p.data.summary}</p>
-      </li>
-    ))}
-  </ul>
-  <p><a href={url('/projects/')}>All work →</a></p>
+  <Ticker items={updates.slice(0, 3).map((u) => `${u.date}: ${u.text}`)} label="Latest updates" />
 
-  <h2>Recent writing</h2>
-  <ul class="list">
-    {posts.map((p) => (
-      <li>
-        <a href={url(`/writing/${p.id}/`)}>{p.data.title}</a>
-        <p class="meta">{formatDate(p.data.date)}</p>
-      </li>
+  <Panel title="Welcome.txt">
+    <div class="prose">
+      <p>
+        Hi, and welcome! This is my personal homepage. Pick a <b>region</b> below to explore.
+        Each one is its own little project, with its own look.
+      </p>
+      <p>Sign my guestbook… once I build one.</p>
+    </div>
+  </Panel>
+
+  <h2 class="visually-hidden">Regions</h2>
+  <div class="directory">
+    {regions.map((region) => (
+      <Panel title={`${region.icon} ${region.title}`} level={3} controls={false}>
+        <div class="region-card">
+          <div>
+            <p><a href={url(`/${region.slug}/`)}><b>Enter {region.title} »</b></a></p>
+            <p>{region.blurb}</p>
+            <p><Status status={region.status} updated={region.updated} /></p>
+          </div>
+        </div>
+      </Panel>
     ))}
-  </ul>
-  <p><a href={url('/writing/')}>All writing →</a></p>
+  </div>
+
+  <Panel title="What's New">
+    <ul class="listing">
+      {updates.map((u) => (
+        <li>
+          <b>{u.date}</b> — {u.href ? <a href={url(u.href)}>{u.text}</a> : u.text}
+        </li>
+      ))}
+    </ul>
+  </Panel>
+
+  <HitCounter label="Online since" value="20261018" />
 </Base>
