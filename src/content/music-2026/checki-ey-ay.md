@@ -1,0 +1,12 @@
+---
+title: "EY AY (Deluxe Slay Jazz)"
+artist: CHĘCKI
+kind: album
+released: 2026-07-10
+order: 2
+links:
+  bandcamp: https://sonarrecords.bandcamp.com/album/ey-ay
+  spotify: https://open.spotify.com/album/2KCfqSx98EokLVFpXecad1
+---
+
+*(Your writing goes here.)*

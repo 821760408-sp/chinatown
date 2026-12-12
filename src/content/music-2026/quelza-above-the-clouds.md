@@ -1,0 +1,13 @@
+---
+title: Above The Clouds I Finally Found Peace
+artist: Quelza
+kind: ep
+released: 2026-01-30
+order: 4
+links:
+  bandcamp: https://ostgut.bandcamp.com/album/above-the-clouds-i-finally-found-peace
+  spotify: https://open.spotify.com/album/0g6DbN5ScFxj0tVRzKgYTw
+  appleMusic: https://music.apple.com/us/album/above-the-clouds-i-finally-found-peace/1870336588
+---
+
+*(Your writing goes here.)*

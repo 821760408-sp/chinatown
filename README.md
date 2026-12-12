@@ -28,7 +28,7 @@ npm run preview   # serve dist/ locally
 
 ### Adding a music entry
 
-Copy `src/content/music-2026/placeholder-album.md`, rename it, fill in the frontmatter
+Copy `src/content/music-2026/anenon-dream-temperature.md`, rename it, fill in the frontmatter
 (`title`, `artist`, `kind`, `order`, and any of `links.bandcamp / spotify / appleMusic / youtube`),
 and write underneath. For a cover, put the image next to the file and set `cover: ./name.jpg`.
 
