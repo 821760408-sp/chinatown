@@ -1,0 +1,12 @@
+---
+title: RAHAT MUSIC
+artist: ALIZADE
+kind: album
+released: 2026-06-19
+order: 1
+links:
+  spotify: https://open.spotify.com/album/73Tida0H3E19TNAq5N1Ht4
+  appleMusic: https://music.apple.com/us/album/rahat-music/6770486987
+---
+
+*(Your writing goes here.)*

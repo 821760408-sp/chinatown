@@ -3,7 +3,7 @@ title: Dream Temperature
 artist: Anenon
 kind: album
 released: 2026-04-24
-order: 1
+order: 3
 cover: ./covers/anenon-dream-temperature.jpg
 links:
   bandcamp: https://anenon.bandcamp.com/album/dream-temperature
