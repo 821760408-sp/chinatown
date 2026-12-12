@@ -4,6 +4,7 @@ artist: Jon Hassell
 kind: album
 released: 2026-10-02
 order: 3
+cover: ./covers/jon-hassell-music-is-invisible.jpg
 links:
   bandcamp: https://jonhassell.bandcamp.com/album/music-is-invisible-pentimento-volume-three
   spotify: https://open.spotify.com/album/7y6nrogjpYO43Z0V1Gdlq8
