@@ -7,6 +7,7 @@ order: 2
 links:
   bandcamp: https://sonarrecords.bandcamp.com/album/ey-ay
   spotify: https://open.spotify.com/album/2KCfqSx98EokLVFpXecad1
+  appleMusic: https://music.apple.com/us/album/ey-ay-deluxe-slay-jazz/6779574874
 ---
 
 *(Your writing goes here.)*
