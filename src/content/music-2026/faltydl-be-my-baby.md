@@ -3,7 +3,7 @@ title: Be My Baby
 artist: FaltyDL
 kind: ep
 released: 2026-07-17
-order: 6
+order: 9
 cover: ./covers/faltydl-be-my-baby.jpg
 links:
   bandcamp: https://faltydl.bandcamp.com/album/be-my-baby-ep

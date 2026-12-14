@@ -3,7 +3,7 @@ title: Memoria
 artist: Carmen Villain
 kind: album
 released: 2026-09-04
-order: 4
+order: 6
 cover: ./covers/carmen-villain-memoria.jpg
 links:
   bandcamp: https://carmenvillain.bandcamp.com/album/memoria

@@ -3,7 +3,7 @@ title: "Music Is Invisible (Pentimento Volume Three)"
 artist: Jon Hassell
 kind: album
 released: 2026-10-02
-order: 7
+order: 10
 cover: ./covers/jon-hassell-music-is-invisible.jpg
 links:
   bandcamp: https://jonhassell.bandcamp.com/album/music-is-invisible-pentimento-volume-three

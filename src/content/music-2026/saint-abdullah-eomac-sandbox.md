@@ -3,7 +3,7 @@ title: When The Sandbox Has No Edge
 artist: Saint Abdullah & Eomac
 kind: album
 released: 2026-10-16
-order: 9
+order: 13
 cover: ./covers/saint-abdullah-eomac-sandbox.jpg
 links:
   bandcamp: https://saintabdullaheomac.bandcamp.com/album/when-the-sandbox-has-no-edge

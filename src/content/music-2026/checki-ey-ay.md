@@ -3,7 +3,7 @@ title: "EY AY (Deluxe Slay Jazz)"
 artist: CHĘCKI
 kind: album
 released: 2026-07-10
-order: 5
+order: 8
 cover: ./covers/checki-ey-ay.jpg
 links:
   bandcamp: https://sonarrecords.bandcamp.com/album/ey-ay

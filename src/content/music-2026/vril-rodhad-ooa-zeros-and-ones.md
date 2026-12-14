@@ -3,7 +3,7 @@ title: A Complex Interplay of Zeros and Ones
 artist: VRIL, Rødhåd & Out Of Place Artefacts
 kind: album
 released: 2026-02-20
-order: 11
+order: 15
 cover: ./covers/vril-rodhad-ooa-zeros-and-ones.jpg
 links:
   bandcamp: https://outofplaceartefacts.bandcamp.com/album/a-complex-interplay-of-zeros-and-ones-wsnwg018
