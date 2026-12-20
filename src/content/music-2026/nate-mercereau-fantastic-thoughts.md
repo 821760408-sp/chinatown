@@ -3,7 +3,7 @@ title: Fantastic Thoughts
 artist: Nate Mercereau
 kind: album
 released: 2026-09-11
-order: 11
+order: 12
 cover: ./covers/nate-mercereau-fantastic-thoughts.jpg
 links:
   bandcamp: https://natemercereau.bandcamp.com/album/fantastic-thoughts
