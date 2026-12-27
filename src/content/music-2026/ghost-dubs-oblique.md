@@ -4,6 +4,7 @@ artist: Ghost Dubs
 kind: album
 released: 2026-09-25
 order: 11
+hidden: true
 cover: ./covers/ghost-dubs-oblique.jpg
 links:
   bandcamp: https://ghostdubs.bandcamp.com/album/oblique

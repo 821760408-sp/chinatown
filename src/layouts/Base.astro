@@ -13,6 +13,17 @@ interface Props {
 const { title, description = SITE.description, theme = frontDoorTheme } = Astro.props;
 const pageTitle = title ? `${title} :: ${SITE.title}` : SITE.title;
 
+/* Deterministic sparkle field: same stars every build, no client JS. */
+const sparkles = Array.from({ length: 56 }, (_, i) => {
+  const x = (i * 37.7 + 11) % 100;
+  const y = (i * 53.3 + 7) % 100;
+  const size = 5 + ((i * 7) % 9);
+  const delay = ((i * 1.37) % 4).toFixed(2);
+  const duration = (2.4 + ((i * 0.61) % 2.8)).toFixed(2);
+  const hue = ['#ffffff', '#ffd9f2', '#c9fff4', '#fff3b8'][i % 4];
+  return { x, y, size, delay, duration, hue };
+});
+
 const themeVars = [
   `--theme-bg:${theme.bg}`,
   `--theme-tile:${theme.tile ? `url('${url(theme.tile)}')` : 'none'}`,
@@ -47,6 +58,14 @@ const themeVars = [
     <meta name="generator" content={Astro.generator} />
   </head>
   <body>
+    <div class="sparkles" aria-hidden="true">
+      {sparkles.map((s) => (
+        <span
+          class="sparkle"
+          style={`left:${s.x}%;top:${s.y}%;width:${s.size}px;height:${s.size}px;background:${s.hue};animation-delay:${s.delay}s;animation-duration:${s.duration}s`}
+        />
+      ))}
+    </div>
     <a class="skip-link" href="#content">Skip to content</a>
     <div class="page">
       <slot name="header" />

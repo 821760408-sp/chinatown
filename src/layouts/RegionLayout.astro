@@ -20,14 +20,17 @@ const isRegionHome = !title;
 <Base title={title ?? region.title} description={description ?? region.blurb} theme={region.theme}>
   <Fragment slot="header">
     <nav class="crumbs" aria-label="Breadcrumb">
-      <a href={url('/')}>« Front door</a>
-      {!isRegionHome && <> » <a href={url(`/${region.slug}/`)}>{region.title}</a></>}
-      {crumbs.map((c) => <> » <a href={url(c.href)}>{c.label}</a></>)}
+      <a class="crumb-home" href={url('/')}><span class="crumb-orb" aria-hidden="true"></span>Front door</a>
+      {!isRegionHome && <> <span aria-hidden="true">»</span> <a href={url(`/${region.slug}/`)}>{region.title}</a></>}
+      {crumbs.map((c) => <> <span aria-hidden="true">»</span> <a href={url(c.href)}>{c.label}</a></>)}
     </nav>
     {isRegionHome && (
       <header class="banner">
-        <h1>{region.icon} {region.title} {region.icon}</h1>
-        <p>~ {region.tagline} ~</p>
+        <p class="banner-eyebrow" aria-hidden="true">✦ side a · est. mmxxvi ✦</p>
+        <h1><span class="banner-icon" aria-hidden="true">{region.icon}</span> {region.title} <span class="banner-icon" aria-hidden="true">{region.icon}</span></h1>
+        <div class="banner-rule" aria-hidden="true"><span></span></div>
+        <p class="banner-tagline">{region.tagline}</p>
+        <p class="banner-sub" aria-hidden="true">ranked by artist · a to z · headphones recommended</p>
       </header>
     )}
   </Fragment>
