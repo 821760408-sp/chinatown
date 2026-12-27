@@ -36,6 +36,8 @@ const music2026 = defineCollection({
       kind: z.enum(['album', 'ep', 'single', 'track']),
       released: z.coerce.date().optional(),
       order: z.number(),
+      // hidden: true keeps the entry file but excludes it from the page.
+      hidden: z.boolean().default(false),
       cover: image().optional(),
       startWith: z.string().optional(),
       pullQuote: z.string().optional(),

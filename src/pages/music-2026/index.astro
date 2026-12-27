@@ -12,6 +12,7 @@ const playlists: ListenLinks = {};
 
 const entries = await Promise.all(
   (await getCollection('music2026'))
+    .filter((entry) => !entry.data.hidden)
     .sort((a, b) => a.data.order - b.data.order)
     .map(async (entry) => ({ entry, Content: (await render(entry)).Content })),
 );

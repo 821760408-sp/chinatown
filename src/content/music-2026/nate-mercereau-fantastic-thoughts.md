@@ -3,7 +3,7 @@ title: Fantastic Thoughts
 artist: Nate Mercereau
 kind: album
 released: 2026-09-11
-order: 12
+order: 15
 cover: ./covers/nate-mercereau-fantastic-thoughts.jpg
 links:
   bandcamp: https://natemercereau.bandcamp.com/album/fantastic-thoughts
@@ -12,4 +12,4 @@ links:
   youtube: https://www.youtube.com/watch?v=Zuo-TeXOvhE
 ---
 
-*(Your writing goes here.)*
+Nate Mercereau is a Los Angeles multi-instrumentalist and producer, widely heard as a collaborator on André 3000's *New Blue Sun*. *Fantastic Thoughts* (Leaving Records, LR308) is written and produced by Mercereau, who plays guitars, guitar synthesizer, zither, clarinet, drums, keyboards, and more across about 41 minutes, with Aaron Steele drumming on the title track and Carlos Niño on percussion. Mercereau frames the album around "radical possible realities" and the creative potential of the imagination.

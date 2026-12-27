@@ -1,5 +1,5 @@
 ---
-// A Win98-style window: titlebar + body. The title is a real heading for screen readers.
+// A classic-Mac-inspired window: titlebar + body. The title is a real heading for screen readers.
 interface Props {
   title: string;
   id?: string;
@@ -14,9 +14,10 @@ const Heading = `h${level}` as 'h2' | 'h3';
 
 <section class:list={['panel', className]} id={id}>
   <Heading class="titlebar">
-    <span>{title}</span>
+    {controls && <span class="controls" aria-hidden="true"><span class="ctl ctl-close"></span></span>}
+    <span class="title-text">{title}</span>
     {controls && (
-      <span class="controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></span>
+      <span class="controls" aria-hidden="true"><span class="ctl ctl-zoom"></span><span class="ctl ctl-collapse"></span></span>
     )}
   </Heading>
   <div class="panel-body">

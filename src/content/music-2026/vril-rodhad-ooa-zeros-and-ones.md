@@ -3,7 +3,7 @@ title: A Complex Interplay of Zeros and Ones
 artist: VRIL, Rødhåd & Out Of Place Artefacts
 kind: album
 released: 2026-02-20
-order: 16
+order: 25
 cover: ./covers/vril-rodhad-ooa-zeros-and-ones.jpg
 links:
   bandcamp: https://outofplaceartefacts.bandcamp.com/album/a-complex-interplay-of-zeros-and-ones-wsnwg018
@@ -12,4 +12,4 @@ links:
   youtube: https://www.youtube.com/playlist?list=OLAK5uy_kLYQyFHrNcqJ5LmZHnlQDh4qoQ1OPqESU
 ---
 
-*(Your writing goes here.)*
+Out Of Place Artefacts is the ongoing collaboration between Berlin producers .Vril and Rødhåd, and this is its third album, after volumes in 2020 and 2022. Released on Rødhåd's WSNWG label (WSNWG018), the 13 tracks run about 55 minutes and were written, produced, and performed at WSNWG Studio in Berlin. GiGi FM and Sara Clarke contribute vocals, Peryl adds guitar and drums on several tracks, and the label describes the record as a move toward calmer soundscapes and more deliberate compositions.
