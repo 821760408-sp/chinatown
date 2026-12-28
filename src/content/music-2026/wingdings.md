@@ -12,4 +12,7 @@ links:
   youtube: https://www.youtube.com/playlist?list=OLAK5uy_l7iC3zWrsZbNvuTSvO-xXz3Z-ghYwK3TU
 ---
 
-This is the debut studio album by Kieran Hebden, better known as Four Tet, under a glyph alias he first used in 2017 and that listeners call Wingdings. Text Records released it as a limited vinyl edition of 2,000 copies in June 2026, then on Bandcamp and streaming services on July 3. The eight tracks run 37 minutes, with album and track titles rendered as glyph strings; several tracks had earlier appeared as singles under different names.
+*Kieran Hebden, better known as Four Tet, first used this glyph alias in 2017; this is the alias's debut album. Text Records released it as a limited vinyl edition of 2,000 copies in June 2026, then on Bandcamp and streaming services on July 3. The eight tracks run 37 minutes, with album and track titles rendered as glyph strings; several tracks had earlier appeared as singles under different names.*
+
+**Verdict:** 
+

@@ -22,9 +22,9 @@ const released = (date: Date) =>
 ---
 
 <RegionLayout region="music-2026">
-  <Panel title="Intro.txt" id="top">
+  {/* <Panel title="Intro.txt" id="top">
     <div class="prose"><Intro /></div>
-  </Panel>
+  </Panel> */}
 
   <Panel title="Contents">
     <ol class="listing">
@@ -50,7 +50,7 @@ const released = (date: Date) =>
           )}
           <div class="entry-content">
             <div class="entry-head">
-              <p class="entry-title"><i>{title}</i></p>
+	      <p class="entry-title"><i>{title}</i></p>
               <p class="entry-artist">{artist}</p>
               {entry.data.released && <p class="meta">Released {released(entry.data.released)}</p>}
               {startWith && <p class="meta">▶ start with: <b>{startWith}</b></p>}
@@ -65,7 +65,7 @@ const released = (date: Date) =>
     );
   })}
 
-  <Panel title="Outro.txt" id="outro">
+  {/* <Panel title="Outro.txt" id="outro">
     <div class="prose"><Outro /></div>
     {Object.keys(playlists).length > 0 && (
       <>
@@ -73,7 +73,7 @@ const released = (date: Date) =>
         <ListenButtons links={playlists} title="the 2026 playlist" />
       </>
     )}
-  </Panel>
+  </Panel> */}
 
   <p class="meta credits">Cover art © the respective artists and labels, shown for identification.</p>
 </RegionLayout>

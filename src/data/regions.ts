@@ -53,7 +53,7 @@ export const regions: Region[] = [
     slug: 'music-2026',
     title: '2026 top picks',
     tagline: 'IN SINO VERITAS', 
-    blurb: 'The records that stayed with me this year, and what they left behind.',
+    blurb: 'When the background noises surface.',
     icon: '♫',
     status: 'new',
     theme: {
@@ -152,7 +152,7 @@ export function getRegion(slug: string): Region {
 
 /** "What's new" log on the front door, newest first. */
 export const updates: { date: string; text: string; href?: string }[] = [
-  { date: '10/18/2026', text: 'Site redesigned. Welcome to the new old web!' },
-  { date: '10/18/2026', text: '2026 Music Retro is up (still filling it in).', href: '/music-2026/' },
-  { date: '10/18/2026', text: 'Site launched.' },
+  // { date: '10/18/2026', text: 'Site redesigned. Welcome to the new old web!' },
+  { date: '12/27/2026', text: '2026 top picks is up.', href: '/music-2026/' },
+  // { date: '10/18/2026', text: 'Site launched.' },
 ];

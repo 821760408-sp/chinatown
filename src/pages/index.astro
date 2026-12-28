@@ -10,13 +10,13 @@ import { url } from '../lib/site';
 
 <Base>
   <header class="banner" slot="header">
-    <h1>~*~ Chinatown's Homepage ~*~</h1>
-    <p>a small corner of the information superhighway</p>
+    <h1>~*~ In Chinatown ~*~</h1>
+    {/* <p>a small corner of the information superhighway</p> */}
   </header>
 
   <Ticker items={updates.slice(0, 3).map((u) => `${u.date}: ${u.text}`)} label="Latest updates" />
 
-  <Panel title="Welcome.txt">
+  {/* <Panel title="Welcome.txt">
     <div class="prose">
       <p>
         Hi, and welcome! This is my personal homepage. Pick a <b>region</b> below to explore.
@@ -24,11 +24,12 @@ import { url } from '../lib/site';
       </p>
       <p>Sign my guestbook… once I build one.</p>
     </div>
-  </Panel>
+  </Panel> */}
 
   <h2 class="visually-hidden">Regions</h2>
   <div class="directory">
-    {regions.map((region) => (
+    {/* {regions.map((region) => ( */}
+    {regions.filter((region) => region.slug === 'music-2026').map((region) => (
       <Panel title={`${region.icon} ${region.title}`} level={3} controls={false}>
         <div class="region-card">
           <div>
@@ -41,7 +42,7 @@ import { url } from '../lib/site';
     ))}
   </div>
 
-  <Panel title="What's New">
+  {/* <Panel title="What's New">
     <ul class="listing">
       {updates.map((u) => (
         <li>
@@ -49,7 +50,7 @@ import { url } from '../lib/site';
         </li>
       ))}
     </ul>
-  </Panel>
+  </Panel> */}
 
-  <HitCounter label="Online since" value="20261018" />
+  {/* <HitCounter label="Online since" value="20261018" /> */}
 </Base>
