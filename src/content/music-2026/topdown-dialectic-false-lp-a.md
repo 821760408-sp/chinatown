@@ -3,7 +3,7 @@ title: False LP A
 artist: Topdown Dialectic
 kind: album
 released: 2026-07-03
-order: 24
+order: 25
 cover: ./covers/topdown-dialectic-false-lp-a.jpg
 links:
   bandcamp: https://falsearalia.bandcamp.com/album/false-lp-a-topdown-dialectic

@@ -3,7 +3,7 @@ title: Episodes
 artist: Sun Electric
 kind: album
 released: 2026-02-27
-order: 23
+order: 24
 cover: ./covers/sun-electric-episodes.jpg
 links:
   bandcamp: https://detunedrecords.bandcamp.com/album/episodes

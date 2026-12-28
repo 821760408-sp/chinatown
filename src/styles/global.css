@@ -3,6 +3,92 @@
  * Regions override the --theme-* variables through RegionLayout.
  */
 
+/* Self-hosted variable fonts (OFL, licenses in src/assets/fonts). */
+@font-face {
+  font-family: 'Space Grotesk';
+  src: url('../assets/fonts/space-grotesk.woff2') format('woff2-variations'),
+       url('../assets/fonts/space-grotesk.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Newsreader';
+  src: url('../assets/fonts/newsreader.woff2') format('woff2-variations'),
+       url('../assets/fonts/newsreader.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Newsreader';
+  src: url('../assets/fonts/newsreader-italic.woff2') format('woff2-variations'),
+       url('../assets/fonts/newsreader-italic.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Space Mono';
+  src: url('../assets/fonts/space-mono-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Space Mono';
+  src: url('../assets/fonts/space-mono-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Space Mono';
+  src: url('../assets/fonts/space-mono-italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Space Mono';
+  src: url('../assets/fonts/space-mono-bolditalic.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'VT323';
+  src: url('../assets/fonts/vt323.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Archivo';
+  src: url('../assets/fonts/archivo.woff2') format('woff2-variations'),
+       url('../assets/fonts/archivo.woff2') format('woff2');
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face { font-family: 'IBM Plex Serif'; src: url('../assets/fonts/plex-serif-regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'IBM Plex Serif'; src: url('../assets/fonts/plex-serif-italic.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'IBM Plex Serif'; src: url('../assets/fonts/plex-serif-medium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'IBM Plex Serif'; src: url('../assets/fonts/plex-serif-mediumitalic.woff2') format('woff2'); font-weight: 500; font-style: italic; font-display: swap; }
+@font-face { font-family: 'IBM Plex Serif'; src: url('../assets/fonts/plex-serif-semibold.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'IBM Plex Serif'; src: url('../assets/fonts/plex-serif-semibolditalic.woff2') format('woff2'); font-weight: 600; font-style: italic; font-display: swap; }
+@font-face { font-family: 'IBM Plex Serif'; src: url('../assets/fonts/plex-serif-bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'IBM Plex Serif'; src: url('../assets/fonts/plex-serif-bolditalic.woff2') format('woff2'); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face {
+  font-family: 'Syne';
+  src: url('../assets/fonts/syne.woff2') format('woff2-variations'),
+       url('../assets/fonts/syne.woff2') format('woff2');
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --page-width: 760px;
 
@@ -20,9 +106,11 @@
   --bevel-dark: #808080;
   --bevel-darker: #404040;
 
-  --font-ui: Verdana, Tahoma, Geneva, sans-serif;
-  --font-text: 'Times New Roman', Times, Georgia, serif;
-  --font-mono: 'Courier New', Courier, monospace;
+  --font-ui: 'Space Grotesk', Verdana, Tahoma, Geneva, sans-serif;
+  --font-display: 'Syne', 'Space Grotesk', Verdana, sans-serif;
+  --font-text: 'Space Grotesk', Verdana, Tahoma, Geneva, sans-serif;
+  --font-mono: 'VT323', 'Courier New', Courier, monospace;
+  --font-terminal: 'VT323', 'Courier New', Courier, monospace;
 
   /* Theme defaults (the front door). */
   --theme-bg: #008080;
@@ -84,7 +172,7 @@ hr {
   border: 0; height: 3px; margin: 24px 0;
   background: linear-gradient(90deg, transparent, #7b1e5a, #00aaaa, #4b0082, transparent);
 }
-code, kbd, pre { font-family: var(--font-mono); }
+code, kbd, pre { font-family: var(--font-mono); font-size: 1.15em; }
 
 .page { position: relative; z-index: 1; max-width: var(--page-width); margin: 0 auto; }
 
@@ -143,9 +231,9 @@ code, kbd, pre { font-family: var(--font-mono); }
     0 0 38px rgba(153, 51, 255, 0.35);
 }
 .banner-eyebrow {
-  margin: 0 0 10px;
-  font: bold 11px/1 var(--font-mono);
-  letter-spacing: 4px;
+  margin: 0 0 8px;
+  font: 19px/1 var(--font-terminal);
+  letter-spacing: 3px;
   text-transform: uppercase;
   color: #7af2e0;
   text-shadow: 0 0 10px rgba(0, 220, 200, 0.8);
@@ -169,20 +257,23 @@ code, kbd, pre { font-family: var(--font-mono); }
 .banner-tagline {
   margin: 0;
   font: italic 19px/1.35 var(--font-text);
+  font-weight: 500;
   color: #e9defc;
   text-shadow: 1px 1px 0 #000000, 0 0 14px rgba(153, 51, 255, 0.6);
 }
 .banner-sub {
   margin: 10px 0 0;
-  font: 10px/1.5 var(--font-mono);
-  letter-spacing: 3px;
+  font: 16px/1.3 var(--font-mono);
+  letter-spacing: 2px;
   text-transform: uppercase;
   color: #a58fd0;
 }
 .banner h1 {
   margin: 0;
-  font: bold clamp(34px, 7vw, 50px)/1.08 var(--font-text); 
-  letter-spacing: 2px;
+  font: 800 clamp(30px, 6vw, 44px)/1.08 var(--font-display);
+  letter-spacing: -0.5px;
+  /* Syne runs wide; squeeze it a touch so the chrome stays tall. */
+  transform: scaleX(0.9);
   /* Chrome lettering, KPT Gradient Designer style. */
   background: linear-gradient(180deg, #ffffff 0%, #b8c8ff 30%, #3a2a6a 50%, #ff9ae2 56%, #7af2e0 78%, #ffffff 100%);
   -webkit-background-clip: text;
@@ -192,8 +283,8 @@ code, kbd, pre { font-family: var(--font-mono); }
 }
 .crumbs {
   display: flex; align-items: center; gap: 8px;
-  font: bold 11px/1 var(--font-mono);
-  letter-spacing: 2.5px;
+  font: 17px/1 var(--font-mono);
+  letter-spacing: 1.5px;
   text-transform: uppercase;
   margin: 0 0 14px;
   color: #a58fd0;
@@ -241,8 +332,8 @@ code, kbd, pre { font-family: var(--font-mono); }
     repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 3px),
     var(--titlebar);
   color: var(--titlebar-fg);
-  font: bold 13px/1.4 var(--font-ui);
-  letter-spacing: 0.6px;
+  font: 20px/1.15 var(--font-terminal);
+  letter-spacing: 0.5px;
   text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.9), 0 0 10px rgba(255, 122, 217, 0.55);
   border-bottom: 1px solid rgba(0, 0, 0, 0.8);
   display: flex;
@@ -275,7 +366,10 @@ code, kbd, pre { font-family: var(--font-mono); }
 .panel > .panel-body > :last-child { margin-bottom: 0; }
 
 /* Long-form writing inside panels */
-.prose { font: 17px/1.6 var(--font-text); }
+.prose {
+  font: 16px/1.65 var(--font-text);
+  font-weight: 400;
+}
 .prose h2, .prose h3 { font-family: var(--font-ui); font-size: 16px; }
 .prose blockquote { margin: 16px 0; padding-left: 12px; border-left: 3px double currentColor; font-style: italic; }
 
@@ -283,17 +377,17 @@ code, kbd, pre { font-family: var(--font-mono); }
 
 .bevel {
   display: inline-block;
-  padding: 4px 14px;
+  padding: 2px 8px;
   /* Chrome pill with an iridescent sheen. */
-  background: linear-gradient(180deg, #ffffff 0%, #cfd4ff 32%, #6a5aa8 52%, #2a1a52 54%, #8a6adf 82%, #e8e2ff 100%);
+  background: linear-gradient(180deg, #b8a8e8 0%, #7a68b8 30%, #453070 52%, #1e1238 54%, #4b3680 82%, #8a76c8 100%);
   color: #ffffff !important;
   text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.9);
-  font: bold 12px/1.4 var(--font-ui);
-  letter-spacing: 0.4px;
+  font: bold 10px/1.35 var(--font-ui);
+  letter-spacing: 0.3px;
   text-decoration: none;
   border: 1px solid #0a0418;
   border-radius: 999px;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 2px 2px 0 rgba(0, 0, 0, 0.6);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 2px 2px 0 rgba(0, 0, 0, 0.6);
   cursor: pointer;
 }
 .bevel:hover {
@@ -339,8 +433,9 @@ code, kbd, pre { font-family: var(--font-mono); }
   white-space: nowrap;
   background: #000000;
   color: #00ff00;
-  font: bold 13px/1 var(--font-mono);
-  padding: 6px 0;
+  font: 20px/1 var(--font-terminal);
+  letter-spacing: 1px;
+  padding: 5px 0;
   border: 2px inset var(--silver);
   margin: 0 0 16px;
 }
@@ -371,7 +466,7 @@ code, kbd, pre { font-family: var(--font-mono); }
   width: 13px; height: 20px;
   background: linear-gradient(#222 50%, #111 50%);
   color: #ff3030;
-  font: bold 15px/20px var(--font-mono);
+  font: 20px/20px var(--font-mono);
   text-align: center;
 }
 
@@ -379,7 +474,12 @@ code, kbd, pre { font-family: var(--font-mono); }
 
 .listing { margin: 0; padding-left: 20px; }
 .listing li { margin: 6px 0; }
-.meta { font: 11px/1.4 var(--font-ui); color: var(--meta-fg, #555555); }
+.meta {
+  font: 16px/1.3 var(--font-mono);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--meta-fg, #555555);
+}
 
 .directory { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 16px; }
 .directory .panel { margin-bottom: 16px; }

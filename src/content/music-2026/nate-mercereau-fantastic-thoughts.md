@@ -12,4 +12,7 @@ links:
   youtube: https://www.youtube.com/watch?v=Zuo-TeXOvhE
 ---
 
-Nate Mercereau is a Los Angeles multi-instrumentalist and producer, widely heard as a collaborator on André 3000's *New Blue Sun*. *Fantastic Thoughts* (Leaving Records, LR308) is written and produced by Mercereau, who plays guitars, guitar synthesizer, zither, clarinet, drums, keyboards, and more across about 41 minutes, with Aaron Steele drumming on the title track and Carlos Niño on percussion. Mercereau frames the album around "radical possible realities" and the creative potential of the imagination.
+*Nate Mercereau is a Los Angeles multi-instrumentalist and producer, widely heard as a collaborator on André 3000's* New Blue Sun. Fantastic Thoughts *(Leaving Records, LR308) is written and produced by Mercereau, who plays guitars, guitar synthesizer, zither, clarinet, drums, keyboards, and more across about 41 minutes, with Aaron Steele drumming on the title track and Carlos Niño on percussion. Mercereau frames the album around "radical possible realities" and the creative potential of the imagination.*
+
+**Verdict:** instant gratification for the prog heads. 
+

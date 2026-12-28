@@ -14,5 +14,5 @@ links:
 
 VEGA *is Drew Lustman's album for Drowned By Locals, following 2025's* Neurotica *on Planet Mu. He wrote it in 2025 between a motorcycle crash and the birth of his second daughter, Vega, and the record is named for her; the title track was written shortly before she was born. The digital edition runs 16 tracks and about 49 minutes, including three bonus tracks, with "Queen Brute" as the lead single, mastering by Rashad Becker, and artwork and design by La Boca. Lustman's own summary: "I skirted death and brought in new life."*
 
-**Verdict:** hodge-podge dance music but it sounds great.
+**Verdict:** hodge-podge dance music ear candy.
 

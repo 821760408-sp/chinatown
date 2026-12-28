@@ -3,7 +3,7 @@ title: "ʅ͡͡͡͡͡͡͡͡͡͡͡(̸̢̛̼̞̭͋ͅ)̸͚̰͛̔̾̀̿͒͂:̴͓̞̑�
 artist: "⣎⡇ꉺლ༽இ•̛)ྀ◞ ༎ຶ ༽ৣৢ؞ৢ؞ؖ ꉺლ"
 kind: album
 released: 2026-07-03
-order: 26
+order: 27
 cover: ./covers/wingdings.jpg
 links:
   bandcamp: https://00000ooooo.bandcamp.com/album/--5

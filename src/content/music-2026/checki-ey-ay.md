@@ -14,5 +14,5 @@ links:
 
 EY AY (Deluxe Slay Jazz) *is the second album by Polish saxophonist Piotr Chęcki, released July 10, 2026 on Sonar Records in editions of 250 LPs and 250 CDs. Chęcki wrote the sketches in about two weeks, then recorded the album in a single six-hour session with drummer Tymek Papior and pianist Marcel Baliński, in one takes with no overdubs or edits. The 12 tracks include two closing remixes, and the subtitle nods to Chęcki's interest in ski jumping and the 1999 game* Deluxe Ski Jump.
 
-**Verdict:** palpable live energy. less in the head than Błoto, but definitely more heart.
+**Verdict:** palpable live energy. less in the head than Błoto, fully in the heart.
 

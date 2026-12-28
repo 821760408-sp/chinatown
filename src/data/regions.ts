@@ -51,8 +51,8 @@ export const frontDoorTheme: Theme = {
 export const regions: Region[] = [
   {
     slug: 'music-2026',
-    title: '2026 Music Retro',
-    tagline: 'records that stayed, sounds that haunted', 
+    title: '2026 top picks',
+    tagline: 'IN SINO VERITAS', 
     blurb: 'The records that stayed with me this year, and what they left behind.',
     icon: '♫',
     status: 'new',

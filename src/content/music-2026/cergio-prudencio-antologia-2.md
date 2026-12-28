@@ -14,5 +14,5 @@ links:
 
 *Cergio Prudencio (born La Paz, 1955) co-founded the Orquesta Experimental de Instrumentos Nativos (OEIN) in 1980 and is now its emeritus director; the ensemble performs on traditional Andean instruments such as siku and tarka.* Antología 2, *released by Buh Records as a limited double LP and digital album with selection and notes by the composer, gathers six works composed between 1989 and 2014 and performed by the OEIN and its chamber ensemble. They include* Cantos crepusculares *(1999), written for the Donaueschingen Festival,* Cantos ofertorios *(2008), and* Lamento *(2014), written for film.*
 
-**Verdict:** archival compositions to cure today's adhd minds. distinctive indigenous influence (Aymara). 
+**Verdict:** archival electroacoustic compositions to cure today's adhd minds. distinctive indigenous influence (Aymara). 
 
