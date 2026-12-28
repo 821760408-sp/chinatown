@@ -31,7 +31,7 @@ const released = (date: Date) =>
       {entries.map(({ entry }) => (
         <li><a href={`#${entry.id}`}>{entry.data.artist} — <i>{entry.data.title}</i></a></li>
       ))}
-      <li class="no-number"><a href="#outro">Outro</a></li>
+      <li class="no-number more-coming">+ more to be added as the year settles…</li>
     </ol>
   </Panel>
 
@@ -115,6 +115,7 @@ const released = (date: Date) =>
   .back-top { text-align: right; font-size: 11px; margin: auto 0 0; padding-top: 16px; }
   .credits { text-align: center; color: var(--theme-fg); }
   .no-number { list-style: none; margin-left: -20px; }
+  .more-coming { color: var(--meta-fg); font-style: italic; margin-top: 6px; }
   @media (max-width: 600px) {
     .entry { min-height: 296px; }
     .cover { opacity: 0.24; }
