@@ -61,7 +61,7 @@ export const regions: Region[] = [
       tile: 'tiles/kpt-nebula.svg', 
       fg: '#cfc4f5',
       panelBg: '#140826',
-      panelFg: '#e3d5b8',
+      panelFg: '#d9d4ea',
       titlebar:
         'linear-gradient(90deg, #1a0533, #4b0082 30%, #0f4c5c 55%, #7b1e5a 80%, #2a0a4a)',
       titlebarFg: '#f0eaff',
