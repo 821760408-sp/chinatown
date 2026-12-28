@@ -15,5 +15,5 @@ links:
 
 *Her influence is centered in Turkey rather than Azerbaijan, where she was born, or Central Asia. After leaving Russia in 2022, she rebuilt her career in Turkish: "24/7" reached No. 2 on Billboard's Turkey Songs chart, Forbes Russia called her the country's most popular female rapper within six months of her arrival, and a 2023 detention and deportation fight over her videos only widened her fame. By late 2026 she was playing Sziget and booking a European club tour, a template for the migrant, trilingual rapper who breaks in a second country and a second language.*
 
-**Verdict:** hi-adrenaline-rap-in-languages-you-dont-know-but-music-so-good-you-dont-care. 
+**VERDICT:** hi-adrenaline-rap-in-languages-you-dont-know-but-music-so-good-you-dont-care. 
 

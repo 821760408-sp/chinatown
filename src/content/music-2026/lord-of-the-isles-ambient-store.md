@@ -15,5 +15,5 @@ links:
 
 Ambient Store *is the sixth album by Lord of the Isles, the Scottish producer Neil McDonald, released on his own Dusk Delay label (DD04) as a limited LP of 300 copies with a script booklet. McDonald built it as a score for an imagined narrative beyond a short script by Robert Ramage that he had read about ten years earlier; the script is printed in the booklet, and the record carries its line about farmers granting freedoms to increase their profits. The seven tracks run about 32 minutes, from the 46-second opener "Lexical Analysis" to the eight-minute closer "Stop Running", with mastering by Miles Whittaker and artwork by Al White.*
 
-**Verdict:** 
+**VERDICT:** 
 

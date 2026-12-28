@@ -15,5 +15,5 @@ links:
 
 *Ghost Dubs is Stuttgart producer Michael Fiedler.* Oblique *is his second album under the name, following 2024's* Damaged, *released on Kevin Martin's PRESSURE imprint and mastered by Stefan Betke. Its twelve tracks run just under an hour, from the lead single "Low Times" to the closer "Almost A Structure." Fiedler also scored* Sound of Falling, *which won the Jury Prize at Cannes in 2025.*
 
-**Verdict:**
+**VERDICT:**
 

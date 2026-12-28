@@ -14,5 +14,5 @@ links:
 
 *Ital Tek is Alan Myson, an English electronic musician from Brighton who moved from dubstep and footwork on Planet Mu toward drone and processed guitar with 2016's* Hollowed. Mind Abandon *(Planet Mu, ZIQ485) runs ten tracks and 45 minutes, made largely away from the computer with live guitar, hand-played percussion, and his own processed vocals. The label frames it as a more human counterpoint to the dense, world-building drone of his previous work.*
 
-**Verdict:** thank you alan, for releasing this gem on my birthday.
+**VERDICT:** thank you alan, for releasing this gem on my birthday.
 

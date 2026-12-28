@@ -14,5 +14,5 @@ links:
 
 Poem 1 *is Ana Roxanne's second full-length album and her second for Kranky, arriving six years after* Because of a Flower *(2020). Its nine tracks, about 38 minutes, put her singing voice in front of sparse piano, violin, and synth arrangements, with Baba Stiltz mixing and contributing production and Joshua Eustis mastering. Roxanne has described the record as coming out of a period of heartbreak, and she originally planned each song as a stanza of one long poem before dropping that structure and keeping the title.*
 
-**Verdict:** purest mood with a voice and a piano.
+**VERDICT:** purest mood with a voice and a piano.
 

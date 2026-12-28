@@ -13,3 +13,5 @@ links:
 ---
 
 FaltyDL is Drew Lustman, a producer with releases on Planet Mu, Ninja Tune, Rush Hour, and his own Blueberry Records. *Be My Baby* is the first release on his new Freak Technique imprint (FREAK001), seven tracks and about 27 minutes, recorded earlier in 2026 and mastered by Lurka. Lustman described the sessions as having no agenda, just freedom in the studio, after friends pushed him to start a label and release music on his own terms.
+
+**VERDICT:** 

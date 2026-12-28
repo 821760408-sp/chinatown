@@ -14,3 +14,5 @@ links:
 ---
 
 OR is the new alias of Barcelona producer Oriol Riverola, known as John Talabot; the name is his initials and the Catalan word for "gold." *Music for Empty Stadiums*, released on AD 93 as the label's 100th release, is his first solo album in over a decade, drawn from some 70 tracks made in lockdown between April and June 2020 and sequenced in the order they were composed. Across 17 tracks and about 95 minutes, he keeps club music's speed, energy, and euphoric synth arpeggios while almost entirely removing the beat, an attempt at the most euphoric possible variant of ambient. Mixing and mastering took more than 18 months; "Nokik Messiah" was the lead single.
+
+**VERDICT:** 

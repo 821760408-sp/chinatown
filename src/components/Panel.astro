@@ -16,8 +16,8 @@ const Heading = `h${level}` as 'h2' | 'h3';
   <Heading class="titlebar">
     {controls && <span class="controls" aria-hidden="true"><span class="ctl ctl-close"></span></span>}
     <span class="title-text">{title}</span>
-    {controls && (
-      <span class="controls" aria-hidden="true"><span class="ctl ctl-zoom"></span><span class="ctl ctl-collapse"></span></span>
+    {Astro.slots.has('titlebar-actions') && (
+      <span class="titlebar-actions"><slot name="titlebar-actions" /></span>
     )}
   </Heading>
   <div class="panel-body">

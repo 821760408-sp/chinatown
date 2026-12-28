@@ -12,4 +12,7 @@ links:
   youtube: https://www.youtube.com/playlist?list=OLAK5uy_liKa85U--UgELaF8W_0dPFatnRTe4LXdE
 ---
 
-Sun Electric are Berlin duo Tom Thiel and Max Loderbauer. *Episodes*, six tracks titled "Episode I" through "Episode VI," is their first album of original material in nearly twenty years. It was built from recordings made with a vintage 1960s Subharchord synthesizer, with support from the Studio for Electroacoustic Music of the Akademie der Künste, and graphics by Ian Anderson at The Designers Republic.
+*Sun Electric are Berlin duo Tom Thiel and Max Loderbauer.* Episodes, *six tracks titled "Episode I" through "Episode VI," is their first album of original material in nearly twenty years. It was built from recordings made with a vintage 1960s Subharchord synthesizer, with support from the Studio for Electroacoustic Music of the Akademie der Künste, and graphics by Ian Anderson at The Designers Republic.*
+
+**VERDICT:** senses deprived. analog sounds so beautiful like vintage wine. 
+

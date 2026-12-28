@@ -14,5 +14,5 @@ links:
 
 Music Is Invisible *is Jon Hassell's first posthumous release and the closing volume of his Pentimento trilogy, after* Listening to Pictures *(2018) and* Seeing Through Sound *(2020), issued on Ndeya, the label he founded. Its four tracks (about 43 minutes) are drawn from his final concert, a trio performance with Rick Cox and John von Seggern at St John at Hackney, London, on 23 May 2015, edited and mixed by Jeff Rona. Themes from the first two Pentimento albums recur throughout, and the cover uses a painting by Mati Klarwein.*
 
-**Verdict:** ⚡️ Electric Forest ⚡️ 
+**VERDICT:** ⚡️ Electric Forest ⚡️ 
 

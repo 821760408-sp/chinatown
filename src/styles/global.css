@@ -341,7 +341,9 @@ code, kbd, pre { font-family: var(--font-mono); font-size: 1.15em; }
   align-items: center;
   gap: 8px;
 }
-.panel > .titlebar .title-text { flex: 1; min-width: 0; }
+.panel > .titlebar { flex-wrap: wrap; }
+.panel > .titlebar .title-text { flex: 1 1 220px; min-width: 0; }
+.panel > .titlebar .titlebar-actions { flex-shrink: 0; margin-left: auto; }
 .panel > .titlebar .controls { display: flex; gap: 4px; flex-shrink: 0; align-items: center; }
 /* KPT orbs: close at left, zoom + collapse at right, rendered as
    glossy spheres in the spirit of the old filter UIs. */

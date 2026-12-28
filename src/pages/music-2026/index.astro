@@ -39,6 +39,7 @@ const released = (date: Date) =>
     const { title, artist, cover, startWith, pullQuote, links } = entry.data;
     return (
       <Panel title={`#${i + 1} ${artist} — ${title}`} id={entry.id}>
+        <ListenButtons slot="titlebar-actions" iconOnly links={links} title={`${title} by ${artist}`} />
         <div class="entry">
           {cover ? (
             <Image src={cover} alt="" width={800} height={800} class="cover" />
@@ -57,7 +58,6 @@ const released = (date: Date) =>
             </div>
             {pullQuote && <p class="pull-quote">“{pullQuote}”</p>}
             <div class="prose"><Content /></div>
-            <ListenButtons links={links} title={`${title} by ${artist}`} />
             <p class="back-top"><a href="#top">↑ back to top</a></p>
           </div>
         </div>
@@ -81,8 +81,8 @@ const released = (date: Date) =>
 <style>
   /* Big cover: full-height backdrop flush to the right edge,
      semi-transparent, text rendered over it. */
-  .entry { position: relative; min-height: 376px; }
-  .entry-content { position: relative; z-index: 1; padding-top: 18px; text-shadow: 0 1px 10px rgba(0, 0, 0, 0.65); }
+  .entry { position: relative; min-height: 376px; display: flex; }
+  .entry-content { position: relative; z-index: 1; flex: 1; display: flex; flex-direction: column; padding-top: 18px; text-shadow: 0 1px 10px rgba(0, 0, 0, 0.65); }
   .entry-head { margin-bottom: 12px; }
   .entry-head p { margin: 0 0 4px; }
   .entry-title {
@@ -111,7 +111,8 @@ const released = (date: Date) =>
     font: italic 19px/1.4 var(--font-text); color: #ffff99;
     font-optical-sizing: auto;
   }
-  .back-top { text-align: right; font-size: 11px; margin: 12px 0 0; }
+  :global(.titlebar-actions .listen) { margin: 0; }
+  .back-top { text-align: right; font-size: 11px; margin: auto 0 0; padding-top: 16px; }
   .credits { text-align: center; color: var(--theme-fg); }
   .no-number { list-style: none; margin-left: -20px; }
   @media (max-width: 600px) {

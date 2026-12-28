@@ -15,5 +15,5 @@ links:
 
 *Doltz is Shun Watanabe, a Japanese techno producer who debuted in 2020.* Final Trace, *his eight-track album for DJ Nobu's Bitta label, is built from pure synthesis: hypnotic, slowly morphing refrains with microscopic detail. A core inspiration was Kōbō Abe's 1960s novel* Woman in the Dunes, *with its repetition and quiet madness inside an inescapable environment.*
 
-**Verdict:** 
+**VERDICT:** 
 

@@ -14,5 +14,5 @@ links:
 
 *Saba Alizadeh, born in Tehran in 1983 and son of tar and setar virtuoso Hossein Alizadeh, plays kamancheh between classical Persian tradition and avant-garde experimentation.* Rituals of the Last Dawn *holds two long pieces recorded in July 2025: "First Ritual," with Pietro Caramelli on guitar and electronics in Leiden, and "Last Ritual," with Liew Niyomkarn on lap steel and electronics in Brussels. Both were created on the spot, meditative in intent.*
 
-**Verdict:** music for contemplation. or ritual.
+**VERDICT:** music for contemplation. or ritual.
 
